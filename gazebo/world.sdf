@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<sdf version="1.9"><world name="research_lab">
+<physics name="physics" type="ignored"><max_step_size>0.002</max_step_size><real_time_factor>1</real_time_factor></physics>
+<plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+<plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+<plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+<light name="sun" type="directional"><pose>0 0 8 0 0 0</pose><diffuse>0.9 0.9 0.9 1</diffuse><direction>-0.3 0.4 -1</direction></light>
+<model name="floor"><static>true</static><link name="link"><pose>0 0 -0.05 0 0 0</pose><collision name="c"><geometry><box><size>20 12 0.1</size></box></geometry></collision><visual name="v"><geometry><box><size>20 12 0.1</size></box></geometry><material><diffuse>0.12 0.27 0.35 1</diffuse></material></visual></link></model>
+
+<plugin filename="gz-sim-buoyancy-system" name="gz::sim::systems::Buoyancy"><uniform_fluid_density>1000</uniform_fluid_density><enable>bot0</enable></plugin>
+<model name="bot0"><pose>0 0 0.65 0 0 0</pose><link name="hull"><inertial><mass>20</mass><inertia><ixx>0.14</ixx><iyy>0.5</iyy><izz>0.5</izz></inertia></inertial><collision name="hull"><geometry><box><size>0.5 0.2 0.2</size></box></geometry></collision><visual name="hull"><geometry><ellipsoid><radii>0.33 0.13 0.13</radii></ellipsoid></geometry><material><diffuse>0.95 0.65 0.12 1</diffuse></material></visual><visual name="fin"><pose>-0.24 0 0.13 0 0 0</pose><geometry><box><size>0.12 0.035 0.16</size></box></geometry><material><diffuse>0.1 0.3 0.45 1</diffuse></material></visual></link>
+<plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl"><topic>/bot0/cmd_vel</topic></plugin>
+<plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher"><odom_topic>/bot0/odom</odom_topic><odom_publish_frequency>30</odom_publish_frequency><dimensions>3</dimensions></plugin><plugin filename="gz-sim-pose-publisher-system" name="gz::sim::systems::PosePublisher"><publish_link_pose>false</publish_link_pose><publish_sensor_pose>false</publish_sensor_pose><publish_collision_pose>false</publish_collision_pose><publish_visual_pose>false</publish_visual_pose><publish_nested_model_pose>false</publish_nested_model_pose><publish_model_pose>true</publish_model_pose><use_pose_vector_msg>true</use_pose_vector_msg><update_frequency>30</update_frequency></plugin></model></world></sdf>

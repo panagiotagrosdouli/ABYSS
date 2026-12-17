@@ -1,0 +1,24 @@
+{
+  "n": "ABYSS",
+  "p": "abyss",
+  "title": "ABYSS",
+  "mode": "abyss",
+  "robots": 1,
+  "starts": [
+    [
+      0,
+      0
+    ]
+  ],
+  "payload": {
+    "seed": 42,
+    "size": 6,
+    "budget": 24,
+    "reserve": 5,
+    "uncertainty": 2,
+    "policy": "robust",
+    "trace": true
+  },
+  "scope": "Native Gazebo submerged vehicle with buoyancy and direct velocity control follows the energy-aware planner route. Energy remains a discrete cost proxy; no calibrated thrusters, hydrodynamic drag, current forces or battery model.",
+  "package": "abyss"
+}
