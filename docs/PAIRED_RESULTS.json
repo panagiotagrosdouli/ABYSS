@@ -1,0 +1,281 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50034325432",
+  "job": 154239877150,
+  "source": "observed completed GitHub Actions job output",
+  "analysis": {
+    "scope": "paired synthetic seed-level percentile bootstrap; marginal intervals without multiplicity adjustment",
+    "baseline": "nominal",
+    "candidate": "robust",
+    "draws": 4000,
+    "groups": {
+      "0": {
+        "returned": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 1,
+          "candidate_mean": 1
+        },
+        "reserve_met": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 1,
+          "candidate_mean": 1
+        },
+        "explored": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 34.4,
+          "candidate_mean": 34.4
+        },
+        "remaining_energy": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 6.466666666666667,
+          "candidate_mean": 6.466666666666667
+        },
+        "exhausted": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 0,
+          "candidate_mean": 0
+        }
+      },
+      "1": {
+        "returned": {
+          "n": 30,
+          "mean_difference": 0.1,
+          "ci95": [
+            0,
+            0.23333333333333334
+          ],
+          "positive": 3,
+          "negative": 0,
+          "ties": 27,
+          "baseline_mean": 0.9,
+          "candidate_mean": 1
+        },
+        "reserve_met": {
+          "n": 30,
+          "mean_difference": 0.8666666666666667,
+          "ci95": [
+            0.7333333333333333,
+            0.9666666666666667
+          ],
+          "positive": 26,
+          "negative": 0,
+          "ties": 4,
+          "baseline_mean": 0.13333333333333333,
+          "candidate_mean": 1
+        },
+        "explored": {
+          "n": 30,
+          "mean_difference": -1.1333333333333333,
+          "ci95": [
+            -2.4,
+            0.2
+          ],
+          "positive": 9,
+          "negative": 17,
+          "ties": 4,
+          "baseline_mean": 28.366666666666667,
+          "candidate_mean": 27.233333333333334
+        },
+        "remaining_energy": {
+          "n": 30,
+          "mean_difference": 7.7,
+          "ci95": [
+            6.2,
+            9.433333333333334
+          ],
+          "positive": 28,
+          "negative": 0,
+          "ties": 2,
+          "baseline_mean": 2.6,
+          "candidate_mean": 10.3
+        },
+        "exhausted": {
+          "n": 30,
+          "mean_difference": -0.1,
+          "ci95": [
+            -0.23333333333333334,
+            0
+          ],
+          "positive": 0,
+          "negative": 3,
+          "ties": 27,
+          "baseline_mean": 0.1,
+          "candidate_mean": 0
+        }
+      },
+      "2": {
+        "returned": {
+          "n": 30,
+          "mean_difference": 0.6,
+          "ci95": [
+            0.43333333333333335,
+            0.7666666666666667
+          ],
+          "positive": 18,
+          "negative": 0,
+          "ties": 12,
+          "baseline_mean": 0.4,
+          "candidate_mean": 1
+        },
+        "reserve_met": {
+          "n": 30,
+          "mean_difference": 0.9333333333333333,
+          "ci95": [
+            0.8333333333333334,
+            1
+          ],
+          "positive": 28,
+          "negative": 0,
+          "ties": 2,
+          "baseline_mean": 0.06666666666666667,
+          "candidate_mean": 1
+        },
+        "explored": {
+          "n": 30,
+          "mean_difference": -2.7666666666666666,
+          "ci95": [
+            -3.966666666666667,
+            -1.6333333333333333
+          ],
+          "positive": 4,
+          "negative": 24,
+          "ties": 2,
+          "baseline_mean": 24.433333333333334,
+          "candidate_mean": 21.666666666666668
+        },
+        "remaining_energy": {
+          "n": 30,
+          "mean_difference": 12.3,
+          "ci95": [
+            10.633333333333333,
+            13.766666666666667
+          ],
+          "positive": 29,
+          "negative": 0,
+          "ties": 1,
+          "baseline_mean": 2.2333333333333334,
+          "candidate_mean": 14.533333333333333
+        },
+        "exhausted": {
+          "n": 30,
+          "mean_difference": -0.6,
+          "ci95": [
+            -0.7666666666666667,
+            -0.43333333333333335
+          ],
+          "positive": 0,
+          "negative": 18,
+          "ties": 12,
+          "baseline_mean": 0.6,
+          "candidate_mean": 0
+        }
+      },
+      "4": {
+        "returned": {
+          "n": 30,
+          "mean_difference": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 0,
+          "candidate_mean": 1
+        },
+        "reserve_met": {
+          "n": 30,
+          "mean_difference": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 0,
+          "candidate_mean": 1
+        },
+        "explored": {
+          "n": 30,
+          "mean_difference": -5.266666666666667,
+          "ci95": [
+            -6.5,
+            -4.06583333333333
+          ],
+          "positive": 1,
+          "negative": 27,
+          "ties": 2,
+          "baseline_mean": 19.3,
+          "candidate_mean": 14.033333333333333
+        },
+        "remaining_energy": {
+          "n": 30,
+          "mean_difference": 20.666666666666668,
+          "ci95": [
+            18.6,
+            22.833333333333332
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 1.3333333333333333,
+          "candidate_mean": 22
+        },
+        "exhausted": {
+          "n": 30,
+          "mean_difference": -1,
+          "ci95": [
+            -1,
+            -1
+          ],
+          "positive": 0,
+          "negative": 30,
+          "ties": 0,
+          "baseline_mean": 1,
+          "candidate_mean": 0
+        }
+      }
+    }
+  }
+}
