@@ -1,0 +1,16 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50036172557",
+  "job": 154246246717,
+  "source": "observed completed GitHub Actions job summary; full data and provenance in workflow artifact",
+  "result": {
+    "scope": "NOAA observed currents; hypothetical static-current round-trip time proxy, not vehicle energy",
+    "source": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20160401&end_date=20160403&station=CFR1624&product=currents&time_zone=gmt&units=metric&application=ABYSS_research&format=csv&bin=9",
+    "sha256": "2411e5be97dcdb5776e896f92e0ce049b2b87bb711e750ec7db574536fda2b64",
+    "metrics": {
+      "observations": 720,
+      "skipped": 0,
+      "nominal_reserve_met": 188,
+      "infeasible": 150
+    }
+  }
+}
