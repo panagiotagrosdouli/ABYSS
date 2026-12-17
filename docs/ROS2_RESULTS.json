@@ -1,0 +1,16 @@
+{
+  "scope": "Observed GitHub Actions output; DDS synthetic fixture, not physical hardware",
+  "run": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50032070930",
+  "job": 154232151528,
+  "tests_passed": 11,
+  "valid_request_passed": true,
+  "invalid_request_rejected": true,
+  "valid_result": {
+    "returned": true,
+    "reserve_met": true,
+    "explored": 16,
+    "remaining_energy": 9,
+    "exhausted": false
+  },
+  "benchmark_run": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50030994118"
+}
