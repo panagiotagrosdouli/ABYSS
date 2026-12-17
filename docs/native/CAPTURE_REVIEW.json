@@ -1,0 +1,16 @@
+{
+  "scope": "Independent post-run review of original CI artifact and published mission summary. Not hardware validation.",
+  "source_run": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50039889139",
+  "artifact": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50039889139/artifacts/17108752817",
+  "artifact_video_decoded": true,
+  "artifact_manifest_verified": true,
+  "artifact_preview_checked_for_gazebo_and_rviz": true,
+  "original_commissioning_flag": true,
+  "ground_truth_displacement_m": {
+    "0": 0.1098184673188088
+  },
+  "last_commanded_goal_error_m": {
+    "0": 0.1098184673188088
+  },
+  "interpretation": "Horizontal return verified; depth and propulsion energy not validated."
+}
