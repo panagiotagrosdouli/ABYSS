@@ -12,7 +12,7 @@ def evaluate(payload):
     budget=integer(payload["budget"],1,1000)
     reserve=integer(payload["reserve"],0,budget)
     uncertainty=integer(payload["uncertainty"],0,20)
-    return trial(seed,size,budget,reserve,uncertainty,payload["policy"])
+    return trial(seed,size,budget,reserve,uncertainty,payload["policy"],include_trace=payload.get("trace") is True)
 
 def respond(raw):
     ident=None

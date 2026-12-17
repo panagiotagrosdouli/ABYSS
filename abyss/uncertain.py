@@ -8,7 +8,7 @@ def reverse(graph):
         for q,c in edges: out[q].append((p,c))
     return out
 
-def trial(seed,size=10,budget=100,reserve=5,uncertainty=2,policy="robust"):
+def trial(seed,size=10,budget=100,reserve=5,uncertainty=2,policy="robust",include_trace=False):
     if size<2 or budget<reserve or reserve<0 or uncertainty<0 or policy not in ("nominal","robust"):
         raise ValueError("invalid scenario")
     nominal,_=world(seed,size);rng=random.Random(seed+999)
@@ -16,12 +16,16 @@ def trial(seed,size=10,budget=100,reserve=5,uncertainty=2,policy="robust"):
     plan={p:[(q,c+(uncertainty if policy=="robust" else 0)) for q,c in edges] for p,edges in nominal.items()}
     base=p=(0,0);back,parent=shortest(reverse(plan),base);visited={base};energy=budget
     exhausted=False
+    phase="explore";trace=[]
+    def snapshot():
+        if include_trace:trace.append({"position":p,"energy":energy,"phase":phase})
+    snapshot()
     def move(path):
         nonlocal p,energy,exhausted
         for q in path:
             cost=actual[p][q]
             if cost>energy: exhausted=True;return
-            energy-=cost;p=q;visited.add(p)
+            energy-=cost;p=q;visited.add(p);snapshot()
     while energy>0 and not exhausted:
         dist,prev=shortest(plan,p)
         options=[(c,q) for q,c in dist.items() if q not in visited and q in back and c+back[q]+reserve<=energy]
@@ -30,9 +34,12 @@ def trial(seed,size=10,budget=100,reserve=5,uncertainty=2,policy="robust"):
         while path[-1]!=p:path.append(prev[path[-1]])
         move(path[-2::-1])
     explored=len(visited)
+    phase="return"
     while not exhausted and p!=base: move([parent[p]])
-    return {"returned":p==base,"reserve_met":p==base and energy>=reserve,
+    result={"returned":p==base,"reserve_met":p==base and energy>=reserve,
             "explored":explored,"remaining_energy":energy,"exhausted":exhausted}
+    if include_trace:result.update(trace=trace,free_cells=sorted(nominal))
+    return result
 
 def benchmark(seeds=30,steps=100):
     if seeds<1 or steps<10: raise ValueError("invalid benchmark size")
