@@ -1,0 +1,27 @@
+{
+  "scope": "Single synthetic pilot run; not hardware or external validation",
+  "source": "GitHub Actions Python 3.12 job log",
+  "run_url": "https://github.com/panagiotagrosdouli/ABYSS/actions/runs/50025808335",
+  "evaluated_commit": "842a834b649e583d3e84b6d89ffcee1bfe5d2d6e",
+  "seed": 42,
+  "steps": 100,
+  "unit_tests": {
+    "passed": 3,
+    "total": 3
+  },
+  "metrics": {
+    "greedy": {
+      "trials": 100,
+      "returns": 60,
+      "reserve_met": 52,
+      "mean_explored": 24.69
+    },
+    "reserve_aware": {
+      "trials": 100,
+      "returns": 100,
+      "reserve_met": 100,
+      "mean_explored": 19.17
+    }
+  },
+  "interpretation": "Higher return rate trades off against coverage."
+}
