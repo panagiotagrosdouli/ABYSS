@@ -31,3 +31,7 @@ License: MIT.
 ## Robustness evaluation
 
 [Phase 3 protocol](docs/PHASE3.md) · [CI results and artifacts](https://github.com/panagiotagrosdouli/ABYSS/actions/workflows/phase3.yml).
+
+## ROS 2 Jazzy research adapter
+
+[Interface and demo](docs/ROS2.md) · [ROS 2 CI](https://github.com/panagiotagrosdouli/ABYSS/actions/workflows/ros2.yml).

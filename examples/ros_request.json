@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "size": 8,
+  "budget": 80,
+  "reserve": 5,
+  "uncertainty": 2,
+  "policy": "robust"
+}
