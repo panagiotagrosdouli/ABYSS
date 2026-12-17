@@ -27,3 +27,7 @@ Explored cells, return feasibility and remaining energy; deterministic energy mo
 - Report failure cases, uncertainty intervals and reproducible configuration.
 
 License: MIT.
+
+## Robustness evaluation
+
+[Phase 3 protocol](docs/PHASE3.md) · [CI results and artifacts](https://github.com/panagiotagrosdouli/ABYSS/actions/workflows/phase3.yml).
